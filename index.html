@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Sistema de Compras</title>
+    <link rel="stylesheet" href="style.css">
+    <h1>Doces Goumerts</h1>
+    <img src="img/imagem.png" alt="img"  class="img-minha">
+</head>
+<body>
+
+<div class="container">
+
+    <h2> Sistema de Compras</h2>
+
+    <form>
+
+        <p>Escolha o produto:</p>
+
+        <label><input type="radio" name="produto" value="doce"> Brownie recheado (Nutella, doce de leite)<label><br>
+        <label><input type="radio" name="produto" value="doce"> Churros gourmet (com vários recheios)</label><br>
+        <label><input type="radio" name="produto" value="doce"> Palha italiana gourmet</label><br><br>
+        <label><input type="radio" name="produto" value="doce"> Trufas artesanais</label><br>
+        <label><input type="radio" name="produto" value="doce"> Alfajor artesanal</label><br>
+        <label><input type="radio" name="produto" value="doce"> Pavê de chocolate com morango</label><br><br>
+        
+
+        Quantidade:
+        <input type="number" id="quantidade" min="1"><br><br>
+
+        Pagamento
+        <select id="pagamento">
+            <option value="">Selecione</option>
+            <option value="Cartão">Cartão</option>
+            <option value="Pix">Pix</option>
+            <option value="Dinheiro">Dinheiro</option>
+        </select><br><br>
+
+        <button type="button" onclick="adicionar()">Adicionar</button>
+        <button type="button" onclick="finalizar()">Finalizar Compra</button>
+
+    </form>
+
+    <div id="carrinho">
+        <p>Carrinho:</p>
+        <p id="lista"></p>
+        <p id="total"></p>
+        
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
